@@ -781,13 +781,15 @@
         };
 
         cv_combo {
-            bindings = <&kp TAB>;
+            bindings = <&ru_lang>;
             key-positions = <50 49>;
+            layers = <0 4>;
         };
 
         xc_combo {
-            bindings = <&kp LA(TAB)>;
+            bindings = <&en_lang>;
             key-positions = <48 49>;
+            layers = <1 3 5>;
         };
 
         dot_comma {
