@@ -790,12 +790,12 @@
             key-positions = <48 49>;
         };
 
-        dotComma_combo {
+        dot_comma {
             bindings = <&sk LGUI>;
-            key-positions = <56 57>;
+            key-positions = <57 56>;
         };
 
-        en_comma {
+        m_comma {
             bindings = <&sk COMMA>;
             key-positions = <56 55>;
             layers = <0 2 4 6>;
