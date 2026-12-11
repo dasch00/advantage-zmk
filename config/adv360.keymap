@@ -797,7 +797,7 @@
             key-positions = <57 56>;
         };
 
-        m_comma {
+        en_comma {
             bindings = <&sk COMMA>;
             key-positions = <56 55>;
             layers = <0 2 4 6>;
